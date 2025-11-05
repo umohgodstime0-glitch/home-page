@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - StudyBolt</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L13.09 8.26L20 9.27L15 14.14L16.18 21.02L12 17.77L7.82 21.02L9 14.14L4 9.27L10.91 8.26L12 2Z" fill="white"/>
+                </svg>
+            </div>
+            <div class="logo-text">StudyBolt</div>
+        </div>
+        <nav class="nav-links">
+            <a href="main.html" class="nav-link">Dashboard</a>
+            <a href="assignments.html" class="nav-link">Assignments</a>
+            <a href="grades.html" class="nav-link">Grades</a>
+            <a href="analytics.html" class="nav-link active">Analytics</a>
+            <a href="resources.html" class="nav-link">Resources</a>
+        </nav>
+    </header>
+    <main class="main-content">
+        <div class="content-header">
+            <h1 class="page-title">Performance Analytics</h1>
+            <div class="voice-control">
+                <div class="voice-btn" id="voiceBtn" role="button" aria-label="Voice Control">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 14C13.66 14 15 12.66 15 11V5C15 3.34 13.66 2 12 2C10.34 2 9 3.34 9 5V11C9 12.66 10.34 14 12 14ZM17.91 11C17.42 11 17 11.42 17 11.91C17 15.91 14.21 19.24 10.5 19.87V21C10.5 21.55 10.95 22 11.5 22H12.5C13.05 22 13.5 21.55 13.5 21V19.87C9.79 19.24 7 15.91 7 11.91C7 11.42 6.58 11 6.09 11H6C5.45 11 5 11.45 5 12C5 16.97 9.03 21 14 21C18.97 21 23 16.97 23 12C23 11.45 22.55 11 22 11H17.91Z" fill="white"/>
+                    </svg>
+                </div>
+                <span>Voice Command: "Show study trends"</span>
+            </div>
+        </div>
+
+        <!-- Analytics Overview -->
+        <div class="analytics-overview">
+            <div class="metric-card">
+                <h3>Study Hours This Week</h3>
+                <div class="metric-value">28.5</div>
+                <div class="metric-change positive">+12% from last week</div>
+            </div>
+            <div class="metric-card">
+                <h3>Assignments Completed</h3>
+                <div class="metric-value">24</div>
+                <div class="metric-change positive">+4 this week</div>
+            </div>
+            <div class="metric-card">
+                <h3>Average Score</h3>
+                <div class="metric-value">89%</div>
+                <div class="metric-change positive">+3% improvement</div>
+            </div>
+        </div>
+
+        <!-- Study Time Chart -->
+        <div class="chart-section">
+            <h2>Study Time by Subject</h2>
+            <div class="chart-container">
+                <div class="chart-bar">
+                    <div class="bar-label">Mathematics</div>
+                    <div class="bar-fill" style="width: 35%"></div>
+                    <div class="bar-value">10.5h</div>
+                </div>
+                <div class="chart-bar">
+                    <div class="bar-label">Physics</div>
+                    <div class="bar-fill" style="width: 28%"></div>
+                    <div class="bar-value">8.4h</div>
+                </div>
+                <div class="chart-bar">
+                    <div class="bar-label">Chemistry</div>
+                    <div class="bar-fill" style="width: 22%"></div>
+                    <div class="bar-value">6.6h</div>
+                </div>
+                <div class="chart-bar">
+                    <div class="bar-label">Biology</div>
+                    <div class="bar-fill" style="width: 15%"></div>
+                    <div class="bar-value">4.5h</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Performance Trends -->
+        <div class="trends-section">
+            <h2>Performance Trends</h2>
+            <div class="trend-cards">
+                <div class="trend-card">
+                    <h4>Weekly Progress</h4>
+                    <div class="trend-chart">
+                        <div class="trend-line" style="height: 60%"></div>
+                        <div class="trend-line" style="height: 75%"></div>
+                        <div class="trend-line" style="height: 80%"></div>
+                        <div class="trend-line" style="height: 85%"></div>
+                        <div class="trend-line" style="height: 90%"></div>
+                    </div>
+                    <p>Consistent improvement over the past 5 weeks</p>
+                </div>
+
+                <div class="trend-card">
+                    <h4>Strength Areas</h4>
+                    <ul class="strength-list">
+                        <li>Mathematics - 95% average</li>
+                        <li>Chemistry - 92% average</li>
+                        <li>Problem-solving skills</li>
+                        <li>Test preparation</li>
+                    </ul>
+                </div>
+
+                <div class="trend-card">
+                    <h4>Areas for Improvement</h4>
+                    <ul class="improvement-list">
+                        <li>Biology - 83% average</li>
+                        <li>Physics lab reports</li>
+                        <li>Time management</li>
+                        <li>Study consistency</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recommendations -->
+        <div class="recommendations-section">
+            <h2>AI Recommendations</h2>
+            <div class="recommendation-cards">
+                <div class="recommendation-card">
+                    <div class="rec-icon">📚</div>
+                    <h4>Study Schedule</h4>
+                    <p>Based on your performance, we recommend dedicating more time to Biology. Try 2 additional hours per week.</p>
+                </div>
+                <div class="recommendation-card">
+                    <div class="rec-icon">🎯</div>
+                    <h4>Focus Areas</h4>
+                    <p>Practice more physics problems involving calculations. Your conceptual understanding is strong.</p>
+                </div>
+                <div class="recommendation-card">
+                    <div class="rec-icon">⏰</div>
+                    <h4>Time Management</h4>
+                    <p>Consider breaking study sessions into 45-minute focused blocks with 10-minute breaks.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

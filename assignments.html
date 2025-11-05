@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignments - StudyBolt</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L13.09 8.26L20 9.27L15 14.14L16.18 21.02L12 17.77L7.82 21.02L9 14.14L4 9.27L10.91 8.26L12 2Z" fill="white"/>
+                </svg>
+            </div>
+            <div class="logo-text">StudyBolt</div>
+        </div>
+        <nav class="nav-links">
+            <a href="main.html" class="nav-link">Dashboard</a>
+            <a href="assignments.html" class="nav-link active">Assignments</a>
+            <a href="grades.html" class="nav-link">Grades</a>
+            <a href="analytics.html" class="nav-link">Analytics</a>
+            <a href="resources.html" class="nav-link">Resources</a>
+        </nav>
+    </header>
+    <main class="main-content">
+        <div class="content-header">
+            <h1 class="page-title">Assignment Center</h1>
+            <div class="voice-control">
+                <div class="voice-btn" id="voiceBtn" role="button" aria-label="Voice Control">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 14C13.66 14 15 12.66 15 11V5C15 3.34 13.66 2 12 2C10.34 2 9 3.34 9 5V11C9 12.66 10.34 14 12 14ZM17.91 11C17.42 11 17 11.42 17 11.91C17 15.91 14.21 19.24 10.5 19.87V21C10.5 21.55 10.95 22 11.5 22H12.5C13.05 22 13.5 21.55 13.5 21V19.87C9.79 19.24 7 15.91 7 11.91C7 11.42 6.58 11 6.09 11H6C5.45 11 5 11.45 5 12C5 16.97 9.03 21 14 21C18.97 21 23 16.97 23 12C23 11.45 22.55 11 22 11H17.91Z" fill="white"/>
+                    </svg>
+                </div>
+                <span>Voice Command: "Show overdue assignments"</span>
+            </div>
+        </div>
+
+        <!-- Assignment Filters -->
+        <div class="assignment-filters">
+            <button class="filter-btn active" data-filter="all">All Assignments</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="overdue">Overdue</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+        </div>
+
+        <!-- Assignment List -->
+        <div class="assignment-list">
+            <div class="assignment-item overdue">
+                <div class="assignment-header">
+                    <h3>Calculus Problem Set</h3>
+                    <span class="assignment-status status-overdue">OVERDUE</span>
+                </div>
+                <div class="assignment-details">
+                    <p>Complete problems 1-15 on differential equations. Show all work and submit as PDF.</p>
+                    <div class="assignment-meta">
+                        <span class="subject">Mathematics</span>
+                        <span class="due-date">Due: Yesterday</span>
+                    </div>
+                </div>
+                <div class="assignment-actions">
+                    <button class="btn btn-primary">Submit Now</button>
+                    <button class="btn btn-outline">Request Extension</button>
+                </div>
+            </div>
+
+            <div class="assignment-item pending">
+                <div class="assignment-header">
+                    <h3>Physics Lab Report</h3>
+                    <span class="assignment-status status-due">DUE TODAY</span>
+                </div>
+                <div class="assignment-details">
+                    <p>Write a comprehensive lab report on the pendulum experiment. Include data analysis and conclusions.</p>
+                    <div class="assignment-meta">
+                        <span class="subject">Physics</span>
+                        <span class="due-date">Due: Today, 11:59 PM</span>
+                    </div>
+                </div>
+                <div class="assignment-actions">
+                    <button class="btn btn-primary">Upload</button>
+                    <button class="btn btn-outline">Start Writing</button>
+                </div>
+            </div>
+
+            <div class="assignment-item pending">
+                <div class="assignment-header">
+                    <h3>Chemistry Research Paper</h3>
+                    <span class="assignment-status">Due in 3 days</span>
+                </div>
+                <div class="assignment-details">
+                    <p>5-page research paper on chemical bonding theories. Use at least 3 academic sources.</p>
+                    <div class="assignment-meta">
+                        <span class="subject">Chemistry</span>
+                        <span class="due-date">Due: Friday</span>
+                    </div>
+                </div>
+                <div class="assignment-actions">
+                    <button class="btn btn-primary">Start</button>
+                    <button class="btn btn-outline">Research Sources</button>
+                </div>
+            </div>
+
+            <div class="assignment-item completed">
+                <div class="assignment-header">
+                    <h3>Biology Presentation</h3>
+                    <span class="assignment-status status-completed">COMPLETED</span>
+                </div>
+                <div class="assignment-details">
+                    <p>Create a presentation on cellular respiration. Include diagrams and explain each stage.</p>
+                    <div class="assignment-meta">
+                        <span class="subject">Biology</span>
+                        <span class="due-date">Submitted: 2 days ago</span>
+                    </div>
+                </div>
+                <div class="assignment-actions">
+                    <button class="btn btn-outline">View Submission</button>
+                    <button class="btn btn-outline">View Grade</button>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

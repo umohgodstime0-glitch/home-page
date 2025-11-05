@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources - StudyBolt</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L13.09 8.26L20 9.27L15 14.14L16.18 21.02L12 17.77L7.82 21.02L9 14.14L4 9.27L10.91 8.26L12 2Z" fill="white"/>
+                </svg>
+            </div>
+            <div class="logo-text">StudyBolt</div>
+        </div>
+        <nav class="nav-links">
+            <a href="main.html" class="nav-link">Dashboard</a>
+            <a href="assignments.html" class="nav-link">Assignments</a>
+            <a href="grades.html" class="nav-link">Grades</a>
+            <a href="analytics.html" class="nav-link">Analytics</a>
+            <a href="resources.html" class="nav-link active">Resources</a>
+        </nav>
+    </header>
+    <main class="main-content">
+        <div class="content-header">
+            <h1 class="page-title">Resource Library</h1>
+            <div class="voice-control">
+                <div class="voice-btn" id="voiceBtn" role="button" aria-label="Voice Control">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 14C13.66 14 15 12.66 15 11V5C15 3.34 13.66 2 12 2C10.34 2 9 3.34 9 5V11C9 12.66 10.34 14 12 14ZM17.91 11C17.42 11 17 11.42 17 11.91C17 15.91 14.21 19.24 10.5 19.87V21C10.5 21.55 10.95 22 11.5 22H12.5C13.05 22 13.5 21.55 13.5 21V19.87C9.79 19.24 7 15.91 7 11.91C7 11.42 6.58 11 6.09 11H6C5.45 11 5 11.45 5 12C5 16.97 9.03 21 14 21C18.97 21 23 16.97 23 12C23 11.45 22.55 11 22 11H17.91Z" fill="white"/>
+                    </svg>
+                </div>
+                <span>Voice Command: "Find calculus videos"</span>
+            </div>
+        </div>
+
+        <!-- Resource Categories -->
+        <div class="resource-categories">
+            <button class="category-btn active" data-category="all">All Resources</button>
+            <button class="category-btn" data-category="videos">Video Lectures</button>
+            <button class="category-btn" data-category="books">Study Guides</button>
+            <button class="category-btn" data-category="practice">Practice Tests</button>
+            <button class="category-btn" data-category="tools">Study Tools</button>
+        </div>
+
+        <!-- Featured Resources -->
+        <div class="featured-resources">
+            <h2>Featured Resources</h2>
+            <div class="resource-grid">
+                <div class="resource-card featured">
+                    <div class="resource-icon">🎥</div>
+                    <h3>Advanced Calculus Series</h3>
+                    <p>Complete video series covering derivatives, integrals, and applications with real-world examples.</p>
+                    <div class="resource-meta">
+                        <span class="duration">12 videos • 8h total</span>
+                        <span class="rating">★★★★★</span>
+                    </div>
+                    <button class="btn btn-primary">Watch Now</button>
+                </div>
+
+                <div class="resource-card featured">
+                    <div class="resource-icon">📚</div>
+                    <h3>Chemistry Formula Handbook</h3>
+                    <p>Comprehensive guide with all essential formulas, reaction mechanisms, and periodic table data.</p>
+                    <div class="resource-meta">
+                        <span class="pages">150 pages</span>
+                        <span class="rating">★★★★☆</span>
+                    </div>
+                    <button class="btn btn-primary">Download</button>
+                </div>
+
+                <div class="resource-card featured">
+                    <div class="resource-icon">🧬</div>
+                    <h3>Biology Interactive Atlas</h3>
+                    <p>Interactive 3D models of cells, organs, and biological systems with detailed explanations.</p>
+                    <div class="resource-meta">
+                        <span class="modules">25 modules</span>
+                        <span class="rating">★★★★★</span>
+                    </div>
+                    <button class="btn btn-primary">Explore</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Resource Library -->
+        <div class="resource-library">
+            <h2>Resource Library</h2>
+            <div class="resource-list">
+                <div class="resource-item">
+                    <div class="resource-type video">Video</div>
+                    <div class="resource-content">
+                        <h4>Newton's Laws of Motion Explained</h4>
+                        <p>Physics fundamentals with practical demonstrations</p>
+                        <div class="resource-tags">
+                            <span class="tag">Physics</span>
+                            <span class="tag">Mechanics</span>
+                        </div>
+                    </div>
+                    <div class="resource-actions">
+                        <button class="btn btn-outline">Watch</button>
+                    </div>
+                </div>
+
+                <div class="resource-item">
+                    <div class="resource-type book">Guide</div>
+                    <div class="resource-content">
+                        <h4>Organic Chemistry Reaction Guide</h4>
+                        <p>Complete reference for organic reactions and mechanisms</p>
+                        <div class="resource-tags">
+                            <span class="tag">Chemistry</span>
+                            <span class="tag">Organic</span>
+                        </div>
+                    </div>
+                    <div class="resource-actions">
+                        <button class="btn btn-outline">Read</button>
+                    </div>
+                </div>
+
+                <div class="resource-item">
+                    <div class="resource-type practice">Practice</div>
+                    <div class="resource-content">
+                        <h4>Calculus Problem Set Generator</h4>
+                        <p>Generate unlimited practice problems with solutions</p>
+                        <div class="resource-tags">
+                            <span class="tag">Mathematics</span>
+                            <span class="tag">Calculus</span>
+                        </div>
+                    </div>
+                    <div class="resource-actions">
+                        <button class="btn btn-outline">Start</button>
+                    </div>
+                </div>
+
+                <div class="resource-item">
+                    <div class="resource-type tool">Tool</div>
+                    <div class="resource-content">
+                        <h4>Equation Solver</h4>
+                        <p>Step-by-step solutions for algebraic and calculus equations</p>
+                        <div class="resource-tags">
+                            <span class="tag">Mathematics</span>
+                            <span class="tag">Algebra</span>
+                        </div>
+                    </div>
+                    <div class="resource-actions">
+                        <button class="btn btn-outline">Use Tool</button>
+                    </div>
+                </div>
+
+                <div class="resource-item">
+                    <div class="resource-type video">Video</div>
+                    <div class="resource-content">
+                        <h4>Cell Structure and Function</h4>
+                        <p>Microscopic view of cellular components and processes</p>
+                        <div class="resource-tags">
+                            <span class="tag">Biology</span>
+                            <span class="tag">Cell Biology</span>
+                        </div>
+                    </div>
+                    <div class="resource-actions">
+                        <button class="btn btn-outline">Watch</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

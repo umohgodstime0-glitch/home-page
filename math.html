@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematics - StudyBolt</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L13.09 8.26L20 9.27L15 14.14L16.18 21.02L12 17.77L7.82 21.02L9 14.14L4 9.27L10.91 8.26L12 2Z" fill="white"/>
+                </svg>
+            </div>
+            <div class="logo-text">StudyBolt</div>
+        </div>
+        <nav class="nav-links">
+            <a href="main.html" class="nav-link">Dashboard</a>
+            <a href="assignments.html" class="nav-link">Assignments</a>
+            <a href="grades.html" class="nav-link">Grades</a>
+            <a href="analytics.html" class="nav-link">Analytics</a>
+            <a href="resources.html" class="nav-link">Resources</a>
+        </nav>
+    </header>
+    <main class="main-content">
+        <div class="content-header">
+            <h1 class="page-title">Mathematics Hub</h1>
+            <div class="voice-control">
+                <div class="voice-btn" id="voiceBtn" role="button" aria-label="Voice Control">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 14C13.66 14 15 12.66 15 11V5C15 3.34 13.66 2 12 2C10.34 2 9 3.34 9 5V11C9 12.66 10.34 14 12 14ZM17.91 11C17.42 11 17 11.42 17 11.91C17 15.91 14.21 19.24 10.5 19.87V21C10.5 21.55 10.95 22 11.5 22H12.5C13.05 22 13.5 21.55 13.5 21V19.87C9.79 19.24 7 15.91 7 11.91C7 11.42 6.58 11 6.09 11H6C5.45 11 5 11.45 5 12C5 16.97 9.03 21 14 21C18.97 21 23 16.97 23 12C23 11.45 22.55 11 22 11H17.91Z" fill="white"/>
+                    </svg>
+                </div>
+                <span>Voice Command: "Solve calculus problem"</span>
+            </div>
+        </div>
+
+        <!-- Math Topics Grid -->
+        <div class="dashboard-grid">
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">Calculus</div>
+                    <div class="card-status">Advanced</div>
+                </div>
+                <div class="card-content">
+                    Derivatives, integrals, limits, and applications. Master the fundamentals of change and motion.
+                </div>
+                <div class="card-footer">
+                    <div class="card-actions">
+                        <button class="btn btn-primary">Practice Problems</button>
+                        <button class="btn btn-outline">Video Tutorials</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">Algebra</div>
+                    <div class="card-status">Intermediate</div>
+                </div>
+                <div class="card-content">
+                    Equations, inequalities, functions, and matrices. Build strong problem-solving skills.
+                </div>
+                <div class="card-footer">
+                    <div class="card-actions">
+                        <button class="btn btn-primary">Solve Equations</button>
+                        <button class="btn btn-outline">Formula Reference</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">Geometry</div>
+                    <div class="card-status">Beginner</div>
+                </div>
+                <div class="card-content">
+                    Shapes, theorems, proofs, and spatial reasoning. Explore the world of shapes and space.
+                </div>
+                <div class="card-footer">
+                    <div class="card-actions">
+                        <button class="btn btn-primary">Interactive Diagrams</button>
+                        <button class="btn btn-outline">Proof Library</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">Statistics</div>
+                    <div class="card-status">Intermediate</div>
+                </div>
+                <div class="card-content">
+                    Data analysis, probability, and inference. Make sense of numbers and uncertainty.
+                </div>
+                <div class="card-footer">
+                    <div class="card-actions">
+                        <button class="btn btn-primary">Data Visualizer</button>
+                        <button class="btn btn-outline">Probability Calculator</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Math Tools Section -->
+        <section class="upload-section">
+            <h2 class="upload-title">Mathematics Tools</h2>
+
+            <div class="upload-options">
+                <div class="upload-option" id="calculator">
+                    <div class="upload-icon">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7 2H17C18.1 2 19 2.9 19 4V20C19 21.1 18.1 22 17 22H7C5.9 22 5 21.1 5 20V4C5 2.9 5.9 2 7 2ZM7 4V8H11V4H7ZM13 4V6H15V4H13ZM7 10V12H9V10H7ZM11 10V12H13V10H11ZM15 10V12H17V10H15ZM7 14V16H9V14H7ZM11 14V16H13V14H11ZM15 14V16H17V14H15Z" fill="#00f3ff"/>
+                        </svg>
+                    </div>
+                    <div class="upload-option-text">Advanced Calculator</div>
+                </div>
+
+                <div class="upload-option" id="graphing">
+                    <div class="upload-icon">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M3 3V21H21V3H3ZM19 19H5V5H19V19ZM7 17H9V13H7V17ZM11 17H13V7H11V17ZM15 17H17V10H15V17Z" fill="#00f3ff"/>
+                        </svg>
+                    </div>
+                    <div class="upload-option-text">Graphing Tool</div>
+                </div>
+
+                <div class="upload-option" id="formula">
+                    <div class="upload-icon">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M14 2H6C4.9 2 4 2.9 4 4V20C4 21.1 4.9 22 6 22H18C19.1 22 20 21.1 20 20V8L14 2ZM16 18H8V16H16V18ZM16 14H8V12H16V14ZM13 9V3.5L18.5 9H13Z" fill="#00f3ff"/>
+                        </svg>
+                    </div>
+                    <div class="upload-option-text">Formula Library</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

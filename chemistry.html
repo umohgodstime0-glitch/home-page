@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chemistry - StudyBolt</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <div class="logo-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L13.09 8.26L20 9.27L15 14.14L16.18 21.02L12 17.77L7.82 21.02L9 14.14L4 9.27L10.91 8.26L12 2Z" fill="white"/>
+                </svg>
+            </div>
+            <div class="logo-text">StudyBolt</div>
+        </div>
+        <nav class="nav-links">
+            <a href="main.html" class="nav-link">Dashboard</a>
+            <a href="assignments.html" class="nav-link">Assignments</a>
+            <a href="grades.html" class="nav-link">Grades</a>
+            <a href="analytics.html" class="nav-link">Analytics</a>
+            <a href="resources.html" class="nav-link">Resources</a>
+        </nav>
+    </header>
+    <main class="main-content">
+        <div class="content-header">
+            <h1 class="page-title">Chemistry Hub</h1>
+            <div class="voice-control">
+                <div class="voice-btn" id="voiceBtn" role="button" aria-label="Voice Control">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 14C13.66 14 15 12.66 15 11V5C15 3.34 13.66 2 12 2C10.34 2 9 3.34 9 5V11C9 12.66 10.34 14 12 14ZM17.91 11C17.42 11 17 11.42 17 11.91C17 15.91 14.21 19.24 10.5 19.87V21C10.5 21.55 10.95 22 11.5 22H12.5C13.05 22 13.5 21.55 13.5 21V19.87C9.79 19.24 7 15.91 7 11.91C7 11.42 6.58 11 6.09 11H6C5.45 11 5 11.45 5 12C5 16.97 9.03 21 14 21C18.97 21 23 16.97 23 12C23 11.45 22.55 11 22 11H17.91Z" fill="white"/>
+                    </svg>
+                </div>
+                <span>Voice Command: "Balance this equation"</span>
+            </div>
+        </div>
+
+        <!-- Chemistry Topics Grid -->
+        <div class="dashboard-grid">
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">Organic Chemistry</div>
+                    <div class="card-status">Advanced</div>
+                </div>
+                <div class="card-content">
+                    Carbon compounds, reactions, and synthesis. Explore the chemistry of life.
+                </div>
+                <div class="card-footer">
+                    <div class="card-actions">
+                        <button class="btn btn-primary">Molecular Builder</button>
+                        <button class="btn btn-outline">Reaction Database</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">Inorganic Chemistry</div>
+                    <div class="card-status">Intermediate</div>
+                </div>
+                <div class="card-content">
+                    Metals, non-metals, coordination compounds, and periodic trends.
+                </div>
+                <div class="card-footer">
+                    <div class="card-actions">
+                        <button class="btn btn-primary">Periodic Table</button>
+                        <button class="btn btn-outline">Compound Analyzer</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">Physical Chemistry</div>
+                    <div class="card-status">Advanced</div>
+                </div>
+                <div class="card-content">
+                    Thermodynamics, kinetics, quantum chemistry, and equilibrium.
+                </div>
+                <div class="card-footer">
+                    <div class="card-actions">
+                        <button class="btn btn-primary">Equilibrium Calculator</button>
+                        <button class="btn btn-outline">Kinetics Simulator</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-card">
+                <div class="card-header">
+                    <div class="card-title">Analytical Chemistry</div>
+                    <div class="card-status">Intermediate</div>
+                </div>
+                <div class="card-content">
+                    Quantitative analysis, spectroscopy, and chemical instrumentation.
+                </div>
+                <div class="card-footer">
+                    <div class="card-actions">
+                        <button class="btn btn-primary">Spectra Analyzer</button>
+                        <button class="btn btn-outline">Titration Lab</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chemistry Tools Section -->
+        <section class="upload-section">
+            <h2 class="upload-title">Chemistry Tools</h2>
+
+            <div class="upload-options">
+                <div class="upload-option" id="periodic">
+                    <div class="upload-icon">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 4H20V20H4V4ZM6 6V18H18V6H6Z" fill="#00ff9d"/>
+                        </svg>
+                    </div>
+                    <div class="upload-option-text">Interactive Periodic Table</div>
+                </div>
+
+                <div class="upload-option" id="balancer">
+                    <div class="upload-icon">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M7 2H17C18.1 2 19 2.9 19 4V20C19 21.1 18.1 22 17 22H7C5.9 22 5 21.1 5 20V4C5 2.9 5.9 2 7 2ZM7 4V8H11V4H7ZM13 4V6H15V4H13ZM7 10V12H9V10H7ZM11 10V12H13V10H11ZM15 10V12H17V10H15ZM7 14V16H9V14H7ZM11 14V16H13V14H11ZM15 14V16H17V14H15Z" fill="#00ff9d"/>
+                        </svg>
+                    </div>
+                    <div class="upload-option-text">Equation Balancer</div>
+                </div>
+
+                <div class="upload-option" id="lab">
+                    <div class="upload-icon">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M19.14 12.94C19.14 12.94 20 13.8 20 15C20 16.1 19.1 17 18 17H6C4.9 17 4 16.1 4 15C4 13.8 4.86 12.94 4.86 12.94C4.86 12.94 5 12.08 5 11C5 9.9 5.9 9 7 9H17C18.1 9 19 9.9 19 11C19 12.08 19.14 12.94 19.14 12.94ZM12 8C10.9 8 10 7.1 10 6C10 4.9 10.9 4 12 4C13.1 4 14 4.9 14 6C14 7.1 13.1 8 12 8Z" fill="#00ff9d"/>
+                        </svg>
+                    </div>
+                    <div class="upload-option-text">Virtual Chemistry Lab</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
